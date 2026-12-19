@@ -24,7 +24,7 @@ coderedact = "coderedact.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-coderedact = ["data/*.txt", "prompts/*.md"]
+coderedact = ["data/*.txt", "prompts/*.md", "web/*.html"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
