@@ -1,0 +1,17 @@
+level = "L2"            # L1 註解 / L2 +字串（L3 識別字、URL、檔名是 M2）
+keep_length = false     # 長度依語言的字串長度計（Python code point、JS UTF-16）
+lexicon = ["lexicon/zh.txt", "lexicon/en.txt"]
+allowlist = "lexicon/allow.txt"      # 中文子字串比對的例外詞
+blocklist = "lexicon/blocklist.txt"  # 加在內建 blocklist 之上；不套用 allowlist
+skip_paths = ["node_modules", ".git", "dist"]
+
+# 選用：替換後再跑一次的檢查，{file} 會換成輸出檔的路徑；依副檔名各設一條
+[validate_cmd]
+".py" = "python -m py_compile {file}"
+".js" = "node --check {file}"
+
+[llm]
+enabled = false   # M3 才會實作
+endpoint = "http://localhost:11434/v1"
+model = "qwen"
+batch_size = 40

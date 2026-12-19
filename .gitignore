@@ -1,0 +1,19 @@
+# 對照表含原文，絕不提交、絕不送出
+mapping.json
+*.mapping.json
+output/
+restored/
+report.md
+detections.json
+
+# 你自己的詞庫（真實詞彙）只留在本機；repo 裡只放 *.example.txt
+lexicon/*.txt
+!lexicon/*.example.txt
+redact.toml
+
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/

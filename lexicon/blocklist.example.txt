@@ -1,0 +1,2 @@
+# 加在內建 blocklist 之上的詞：命中即中止，不輸出任何檔案。
+# 內建那份在 src/coderedact/data/blocklist_builtin.txt，一律載入。

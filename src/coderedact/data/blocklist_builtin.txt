@@ -1,0 +1,26 @@
+# coderedact 內建 blocklist：一律載入，不能關閉。
+# 只放單獨出現就明確指向「未成年人與性」的詞，命中即中止、不輸出任何檔案。
+# 使用者自己的 lexicon/blocklist.txt 會加在這份之上。
+loli
+lolis
+lolicon
+shotacon
+jailbait
+pedo
+pedophile
+pedophiles
+pedophilia
+paedophile
+paedophilia
+csam
+child porn
+kiddie porn
+underage sex
+蘿莉控
+萝莉控
+戀童
+恋童
+幼女
+童妓
+兒童色情
+儿童色情

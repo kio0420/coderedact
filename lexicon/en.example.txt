@@ -1,0 +1,7 @@
+# 每行一個詞；可在 Tab 後面加等級 explicit / suggestive / uncertain（預設 explicit）
+# 英文要整段相符才算命中：ban 不會命中 banner。詞形變化要逐一列出。
+# 這是假詞範例，複製成 en.txt 後換成你自己的詞（en.txt 不會被 git 追蹤）。
+banana
+bananas
+big banana
+plum	suggestive

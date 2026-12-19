@@ -1,0 +1,8 @@
+# 測試用假詞庫：banana 系列當成敏感詞，沒有任何真實成人內容
+banana
+bananas
+ban
+big banana
+really big banana bunch
+plum	suggestive
+cherry	uncertain
