@@ -53,6 +53,17 @@ coderedact restore output/ -m mapping.json -o restored/   # 輸出資料夾，�
 coderedact check src/ -o output/ -m mapping.json          # 只跑驗證器
 ```
 
+### 網頁介面
+
+```bash
+coderedact serve            # 自動開瀏覽器：http://127.0.0.1:8765/
+coderedact serve --port 0 --no-browser
+```
+
+同一頁就能做完三步：貼上程式碼或選資料夾 → 複製 PROMPT.md 給 AI → 把 AI 的回覆貼回來換回原文。也可以上傳替換後的檔案，下載還原成和原檔相同的版本。
+
+網頁只聽 127.0.0.1，不會對外開放；對照表只放在這個程式的記憶體裡，關掉就消失，要留著就按「下載 mapping.json」，下次再用「用之前存下來的 mapping.json」載入。別的網站沒辦法偷偷呼叫它：伺服器會檢查 Host，而且每個請求都要帶這一頁才有的 token。
+
 常用選項：`--level L1|L2`、`--keep-length`、`--config redact.toml`、`--dry-run`。
 
 `mapping.json` 和 `report.md` 預設寫在目前資料夾，不放進 `output/`，而且工具不允許你把它們指定到 `output/` 裡，因為 `output/` 是要拿去送出的。`mapping.json` 的權限是只有自己能讀。

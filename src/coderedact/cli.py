@@ -218,6 +218,25 @@ def check(
     typer.echo(f"{len(m['files'])} 個檔案全部通過驗證")
 
 
+@app.command()
+def serve(
+    port: int = typer.Option(8765, "--port", help="本機的埠號；0 表示隨機"),
+    no_browser: bool = typer.Option(False, "--no-browser", help="不要自動開瀏覽器"),
+    config: Optional[Path] = ConfigOpt,
+):
+    """開一個只在這台電腦上能用的網頁介面。"""
+    from .web import serve as run_serve
+
+    try:
+        cfg = load_config(config, Path.cwd())
+    except CodeRedactError as exc:
+        _fail(exc)
+    try:
+        run_serve(cfg, port, not no_browser)
+    except OSError as exc:
+        _fail(CodeRedactError(f"無法在埠 {port} 啟動（{exc}）；可以用 --port 換一個"))
+
+
 def main() -> None:
     app()
 
